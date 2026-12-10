@@ -6,6 +6,19 @@
 
 ---
 
+> [!WARNING]
+> **This CLI is deprecated in favour of the official Voiceflow CLI.**
+>
+> `voiceflow-cli` is no longer maintained. Please use the official Voiceflow CLI (`vf`) instead:
+>
+> - Repository: [voiceflow/cli](https://github.com/voiceflow/cli)
+> - Documentation: [docs.voiceflow.com/cli/overview](https://docs.voiceflow.com/cli/overview)
+> - Migration guide: [Migrating from the community CLI](https://docs.voiceflow.com/cli/migrating-from-the-community-cli)
+>
+> Dependabot updates and pull requests are paused on this repository: no new features, fixes or dependency upgrades will be released.
+
+---
+
 `voiceflow-cli` is a command-line tool that helps Voiceflow users test their agents and interact with them in various ways.
 It is useful for your day-to-day tasks or if you want to integrate it with your favorite CI tool.
 

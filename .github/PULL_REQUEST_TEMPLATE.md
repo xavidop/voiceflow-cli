@@ -1,5 +1,9 @@
 <!--
 
+⚠️ This CLI is deprecated in favour of the official Voiceflow CLI
+(https://github.com/voiceflow/cli) and pull requests are paused on this
+repository. Please contribute there instead.
+
 Hi, thanks for contributing!
 
 Please make sure you read our CONTRIBUTING guide.
